@@ -1,0 +1,4 @@
+| Customer\_ID | Product\_Category | Purchase\_Amount | Date       | City          | Region | Items\_Purchased |
+| ------------ | ----------------- | ---------------- | ---------- | ------------- | ------ | ---------------- |
+| C001         | Electronics       | 850              | 2025-06-15 | New York      | East   | 4                |
+| C002         | Furniture         | 1200             | 2025-03-10 | San Francisco | West   | 5                |

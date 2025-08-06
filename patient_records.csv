@@ -1,0 +1,16 @@
+Patient_ID,Name,Age,Blood_Pressure,Cholesterol,Disease,Family_History,City
+P001,Alice,45,130,180,None,No,New York
+P002,Bob,62,140,210,Diabetes,Yes,Los Angeles
+P003,Charlie,30,118,195,None,No,Chicago
+P004,David,70,135,220,Heart Disease,Yes,Houston
+P005,Eva,55,125,205,Diabetes,Yes,New York
+P006,Frank,68,145,230,Heart Disease,Yes,Houston
+P007,Grace,39,122,185,None,No,Austin
+P008,Helen,50,138,199,Diabetes,Yes,Los Angeles
+P009,Ian,29,110,175,None,No,Seattle
+P010,Jack,80,142,240,Heart Disease,Yes,Houston
+P011,Karen,59,128,215,Diabetes,Yes,San Francisco
+P012,Liam,65,132,200,None,No,Dallas
+P013,Mona,40,115,198,None,No,Miami
+P014,Nathan,75,150,250,Heart Disease,Yes,Boston
+P015,Olivia,53,133,202,Diabetes,Yes,New York

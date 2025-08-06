@@ -1,0 +1,5 @@
+Country,Continent,TotalCases,TotalRecovered,TotalDeaths,NewCases,Date
+India,Asia,44000000,43000000,526000,1200,2025-08-01
+USA,North America,98000000,96000000,1100000,5000,2025-08-01
+Brazil,South America,35000000,34000000,690000,800,2025-08-01
+...
